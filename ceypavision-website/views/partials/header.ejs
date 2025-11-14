@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- SEO Meta Tags -->
+    <title><%= title %></title>
+    <meta name="description" content="<%= description %>">
+    <meta name="keywords" content="<%= keywords || 'ceypa vision, inşaat, iç mimarlık, kentsel dönüşüm, mobilya, mutfak, gayrimenkul, izmir' %>">
+    <meta name="author" content="Ceypa Vision">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ceypavision.com.tr">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ceypavision.com.tr">
+    <meta property="og:title" content="<%= title %>">
+    <meta property="og:description" content="<%= description %>">
+    <meta property="og:image" content="/images/logo/ceypa-logo.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ceypavision.com.tr">
+    <meta property="twitter:title" content="<%= title %>">
+    <meta property="twitter:description" content="<%= description %>">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- GLightbox for Portfolio -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">
+                    <img src="/images/logo/ceypa-logo.jpg" alt="Ceypa Vision Logo" class="logo-img">
+                </a>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="/" class="nav-link">Ana Sayfa</a></li>
+                    <li class="nav-item"><a href="/hakkimizda" class="nav-link">Hakkımızda</a></li>
+                    <li class="nav-item nav-dropdown">
+                        <a href="/hizmetler" class="nav-link">Hizmetler</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/hizmetler/insaat">İnşaat</a></li>
+                            <li><a href="/hizmetler/ic-mimarlik">İç Mimarlık</a></li>
+                            <li><a href="/hizmetler/kentsel-donusum">Kentsel Dönüşüm</a></li>
+                            <li><a href="/hizmetler/mobilya-mutfak">Mobilya & Mutfak</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="/portfolio" class="nav-link">Portföy</a></li>
+                    <li class="nav-item"><a href="/iletisim" class="nav-link">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
